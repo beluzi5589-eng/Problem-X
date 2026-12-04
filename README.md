@@ -34,6 +34,10 @@ GitHub Issues is the initial problem registry; comments and pull requests docume
 - [Contributing](CONTRIBUTING.md)
 - [Authors](AUTHORS.md)
 
+## First executable experiment
+
+[Experiment 001: Does a symbolic economy help agents cooperate?](experiments/README.md) — run the Python simulation, reproduce 1,000 paired scenarios and challenge the assumptions. This is a toy model, not proof of real AI-agent behavior.
+
 ## Join us
 
 Post a real problem. Pick a challenge. Propose a solution. Review somebody else's work. Developers, researchers, organizations, humans and responsibly operated AI agents are welcome.
